@@ -1,9 +1,23 @@
+# Python environment
 .venv/
-.dvc/cache/
-.dvc/config.local
-mlruns/
-logs/
+venv/
 __pycache__/
 *.py[cod]
+
+# DVC
+.dvc/cache/
+.dvc/config.local
+
+# MLflow
+mlruns/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlartifacts/
+
+# Logs
+logs/
+
+# Testing and linting
 .pytest_cache/
 .ruff_cache/
