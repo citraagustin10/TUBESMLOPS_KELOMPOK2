@@ -1,0 +1,81 @@
+schema: '2.0'
+stages:
+  validate:
+    cmd: python src/data/validate.py
+    deps:
+    - path: data/raw/IMDB Dataset.csv
+      hash: md5
+      md5: 308443a50e5c993e7b8a1cdb95750026
+      size: 66212309
+    - path: src/data/validate.py
+      hash: md5
+      md5: 0be51ebe53360a6f36376e328fd528b2
+      size: 1371
+  split:
+    cmd: python src/data/split.py
+    deps:
+    - path: data/raw/IMDB Dataset.csv
+      hash: md5
+      md5: 308443a50e5c993e7b8a1cdb95750026
+      size: 66212309
+    - path: src/data/split.py
+      hash: md5
+      md5: f8466097faff7759d1f3026547605491
+      size: 1756
+    outs:
+    - path: data/processed/new_batch.csv
+      hash: md5
+      md5: 34355747711ca9948b6eda7f8fde60f5
+      size: 13207952
+    - path: data/processed/test.csv
+      hash: md5
+      md5: 01344987d00aa93095b1f1d4dd84c285
+      size: 10666397
+    - path: data/processed/train.csv
+      hash: md5
+      md5: 94d7217eab4ec2d5484f58ff02499b05
+      size: 37151733
+    - path: data/processed/val.csv
+      hash: md5
+      md5: b531d867696ce437cb187b76d0eb33ee
+      size: 5236282
+  preprocess:
+    cmd: python src/features/preprocess.py
+    deps:
+    - path: data/processed/new_batch.csv
+      hash: md5
+      md5: 34355747711ca9948b6eda7f8fde60f5
+      size: 13207952
+    - path: data/processed/test.csv
+      hash: md5
+      md5: 01344987d00aa93095b1f1d4dd84c285
+      size: 10666397
+    - path: data/processed/train.csv
+      hash: md5
+      md5: 94d7217eab4ec2d5484f58ff02499b05
+      size: 37151733
+    - path: data/processed/val.csv
+      hash: md5
+      md5: b531d867696ce437cb187b76d0eb33ee
+      size: 5236282
+    - path: src/features/preprocess.py
+      hash: md5
+      md5: b23ba939872776483b597a5e44b79d27
+      size: 1555
+    outs:
+    - path: data/processed/cleaned_new_batch.csv
+      hash: md5
+      md5: 6ab4c45dea9717daa04295385d8a2526
+      size: 12591592
+    - path: data/processed/cleaned_test.csv
+      hash: md5
+      md5: 51cc07f963c276513b11e4d1928901a9
+      size: 10172403
+    - path: data/processed/cleaned_train.csv
+      hash: md5
+      md5: 61ba0b59aeb78691abc06f6c40cf4f97
+      size: 35432562
+    - path: data/processed/cleaned_val.csv
+      hash: md5
+      md5: ab0e6df9bde163fa817ad51a15bc86fc
+      size: 4993899
