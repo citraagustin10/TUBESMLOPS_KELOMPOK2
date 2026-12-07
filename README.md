@@ -1,62 +1,67 @@
-# TUBESMLOPS_KELOMPOK2
-# 🎬 Implementasi Experiment Tracking Menggunakan MLflow pada Analisis Komparatif Model Machine Learning untuk Klasifikasi Sentimen Ulasan Film IMDb
+# MLflow Experiment Tracking & Optuna Hyperparameter Tuning
 
-## 📌 Deskripsi Proyek
+## 👤 Informasi Anggota
 
-Proyek ini berfokus pada penerapan Machine Learning Operations (MLOps) dalam pengembangan sistem klasifikasi sentimen ulasan film IMDb.
+- **Nama:** Erma Daniar Safitri
+- **NIM:** 123450061
+- **Branch:** `123450061`
 
-Pengembangan proyek mencakup pengelolaan data, experiment tracking, hyperparameter tuning, model serving, pengujian otomatis, serta monitoring model machine learning.
+## 📌 Deskripsi
 
-Implementasi dilakukan secara kolaboratif dengan pembagian tanggung jawab kepada setiap anggota kelompok untuk membangun alur kerja machine learning yang terstruktur, terukur, dan mudah direproduksi.
+Branch ini digunakan untuk mengembangkan komponen MLflow Experiment Tracking dan Optuna Hyperparameter Tuning pada proyek klasifikasi sentimen ulasan film IMDb.
 
-## 🎯 Tujuan Proyek
+Pengembangan berfokus pada pencatatan eksperimen machine learning, pengelolaan hasil eksperimen, serta optimasi hyperparameter untuk memperoleh konfigurasi model dengan performa terbaik.
 
-1. Menerapkan praktik MLOps dalam pengembangan model klasifikasi sentimen.
-2. Melakukan pencatatan dan pengelolaan eksperimen menggunakan MLflow.
-3. Melakukan hyperparameter tuning untuk memperoleh konfigurasi model terbaik.
-4. Mengelola versi dataset dan model.
-5. Mengimplementasikan model serving menggunakan FastAPI.
-6. Menerapkan CI/CD dan automated testing.
-7. Melakukan monitoring performa model serta mendeteksi data drift.
+## 🎯 Tanggung Jawab
 
-## 📊 Dataset
+### 1. MLflow Experiment Tracking
 
-- **Nama Dataset:** IMDb Dataset of 50K Movie Reviews
-- **Sumber:** Kaggle
-- **Jumlah Data:** 50.000 review
-- **Fitur:** Review teks film
-- **Target:** Sentiment
-- **Kelas:** Positive dan Negative
+- Mengimplementasikan MLflow untuk mengelola eksperimen machine learning.
+- Melakukan minimal 10 experiment runs.
+- Mencatat parameter setiap eksperimen.
+- Mencatat metrics hasil evaluasi model.
+- Menyimpan artifacts eksperimen.
+- Membandingkan hasil setiap eksperimen.
 
-Dataset digunakan untuk membangun model klasifikasi sentimen berdasarkan teks ulasan film.
+### 2. Optuna Hyperparameter Tuning
+
+- Mengimplementasikan Optuna untuk optimasi hyperparameter.
+- Menentukan parameter dan search space.
+- Menjalankan proses optimasi model.
+- Menyimpan hasil optimasi.
+- Mengidentifikasi kombinasi hyperparameter terbaik.
 
 ## 🛠️ Teknologi yang Digunakan
 
 | Teknologi | Kegunaan |
 |---|---|
 | Python | Bahasa pemrograman |
-| Scikit-learn | Pengembangan model machine learning |
 | MLflow | Experiment tracking |
 | Optuna | Hyperparameter tuning |
-| DVC | Data versioning |
-| FastAPI | Model serving melalui API |
-| GitHub Actions | CI/CD |
-| Evidently | Monitoring dan data drift |
+| Scikit-learn | Pengembangan dan evaluasi model |
 
-## 👥 Anggota dan Pembagian Tugas
+## 📈 Progress Pengerjaan
 
-| Anggota | NIM | Tanggung Jawab |
-|---|---|---|
-| Citra Agustin | 123450108 | Data Management dan DVC |
-| Erma Daniar Safitri | 123450061 | MLflow Experiment Tracking dan Optuna Hyperparameter Tuning |
-| Lia Hana Ichisasmita | 123450089 | FastAPI dan Model Registry |
-| Melinza Nabila | 123450122 | CI/CD dan Testing |
-| Anggi Puspita Ningrum | 123450012 | Monitoring dan Retraining |
+### MLflow Experiment Tracking
+- [ ] Persiapan environment dan instalasi MLflow.
+- [ ] Integrasi MLflow dengan proses training.
+- [ ] Implementasi minimal 10 experiment runs.
+- [ ] Logging parameters, metrics, dan artifacts.
+- [ ] Perbandingan hasil eksperimen.
 
-## 🌿 Struktur Branch
+### Optuna Hyperparameter Tuning
+- [ ] Instalasi dan konfigurasi Optuna.
+- [ ] Menentukan objective function.
+- [ ] Menentukan hyperparameter search space.
+- [ ] Menjalankan proses optimasi.
+- [ ] Menentukan hyperparameter terbaik.
+- [ ] Evaluasi model hasil tuning.
 
-Setiap anggota menggunakan branch masing-masing untuk mengembangkan bagian proyek sesuai pembagian tugas.
+## 📝 Riwayat Pengembangan
 
+<<<<<<< HEAD
+Setiap perubahan dan pengembangan pada komponen MLflow dan Optuna akan didokumentasikan melalui commit pada branch `123450061` sebelum diintegrasikan ke branch utama melalui pull request.
+=======
 | Branch | Penanggung Jawab |
 |---|---|
 | `main` | Repository utama kelompok |
@@ -115,3 +120,4 @@ https://github.com/citraagustin10/TUBESMLOPS_KELOMPOK2.git
 **Kelompok 2 — Tugas Besar MLOps**
 
 Proyek ini dikembangkan secara kolaboratif sebagai implementasi praktik Machine Learning Operations pada sistem klasifikasi sentimen ulasan film IMDb.
+>>>>>>> main
