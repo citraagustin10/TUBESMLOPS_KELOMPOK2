@@ -1,0 +1,12 @@
+OPTUNA BEST MODEL
+================
+Algorithm: Logistic Regression
+Study name: imdb-logistic-regression-tuning
+Parent run ID: d9276b9a45de43efb37c0209a5cec44c
+Best child run ID: a247249e7be14edd8820589173d12317
+Best trial: 14
+Best val_f1_macro: 0.907238
+Best parameters: {'C': 2.91675547440157, 'max_features': 25000, 'ngram_type': 'bigram'}
+Data hash: 308443a50e5c993e7b8a1cdb95750026
+Git commit: 914caa49266608d8c33d659c32b7edfc8b3ae449
+Git branch: 123450061
