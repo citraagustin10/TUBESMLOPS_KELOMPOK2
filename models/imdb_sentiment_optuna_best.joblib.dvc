@@ -1,0 +1,5 @@
+outs:
+- md5: 3825b02064b41ead6508ced5fb83efc2
+  size: 478700
+  hash: md5
+  path: imdb_sentiment_optuna_best.joblib
