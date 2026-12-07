@@ -1,0 +1,10 @@
+OPTUNA BEST MODEL - TEST EVALUATION
+===================================
+Best Run ID: a247249e7be14edd8820589173d12317
+Test data size: 8000
+
+Test Metrics:
+test_f1_macro: 0.904996
+test_accuracy: 0.905000
+test_precision: 0.905074
+test_recall: 0.905000
