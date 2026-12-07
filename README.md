@@ -83,7 +83,6 @@ TUBESMLOPS_KELOMPOK2/
 └── .gitignore
 ```
 
-*Struktur folder dapat disesuaikan dengan kebutuhan implementasi proyek.*
 
 ## 🔄 Alur Pengembangan
 
