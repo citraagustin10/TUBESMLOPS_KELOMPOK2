@@ -1,0 +1,7 @@
+Algorithm: Logistic Regression
+Run name: LR_C2_bigram_20k
+Run ID: 0f14827191434f4ca4bfab18715cdd50
+Validation F1 Macro: 0.905740
+Test F1 Macro: 0.899745
+Data hash: 308443a50e5c993e7b8a1cdb95750026
+Git commit: a863d1ecfa34862d2faeafce2df98a39326a2bee
