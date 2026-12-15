@@ -1,6 +1,6 @@
-from pathlib import Path
 
 import matplotlib
+
 matplotlib.use("Agg")
 
 import mlflow
@@ -15,7 +15,6 @@ from src.models.train import (
     calculate_metrics,
     load_dataset,
 )
-
 
 # =====================================================
 # KONFIGURASI
@@ -117,6 +116,7 @@ display.figure_.savefig(
 )
 
 import matplotlib.pyplot as plt
+
 plt.close(display.figure_)
 
 

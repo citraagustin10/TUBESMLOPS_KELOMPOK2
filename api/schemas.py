@@ -3,6 +3,7 @@ from typing import Literal
 
 from pydantic import BaseModel, Field, constr
 
+
 class PredictionRequest(BaseModel):
     """
     Format input untuk prediksi sentimen.

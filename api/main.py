@@ -1,12 +1,11 @@
 
-from contextlib import asynccontextmanager
-from pathlib import Path
-from datetime import datetime, timezone
 import csv
+from contextlib import asynccontextmanager
+from datetime import UTC, datetime
+from pathlib import Path
 
 import mlflow
 import mlflow.sklearn
-
 from fastapi import FastAPI, HTTPException
 from mlflow.tracking import MlflowClient
 
@@ -150,7 +149,7 @@ def log_prediction(
 
         writer.writerow({
             "timestamp": datetime.now(
-                timezone.utc
+                UTC
             ).isoformat(),
             "review": review,
             "label": label,

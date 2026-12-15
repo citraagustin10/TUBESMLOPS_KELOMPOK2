@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+scikit-learn
+pandas
+numpy
+matplotlib
+mlflow>=2.15.0
+sqlalchemy>=2.0.0
+dvc
+pytest
+httpx
+ruff
+joblib

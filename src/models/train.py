@@ -25,20 +25,18 @@ import mlflow.sklearn
 import numpy as np
 import pandas as pd
 import yaml
-
-from sklearn.pipeline import Pipeline
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
-from sklearn.svm import LinearSVC
-from sklearn.naive_bayes import MultinomialNB
 from sklearn.metrics import (
+    ConfusionMatrixDisplay,
     accuracy_score,
+    f1_score,
     precision_score,
     recall_score,
-    f1_score,
-    ConfusionMatrixDisplay,
 )
-
+from sklearn.naive_bayes import MultinomialNB
+from sklearn.pipeline import Pipeline
+from sklearn.svm import LinearSVC
 
 # =========================================================
 # 1. KONFIGURASI
