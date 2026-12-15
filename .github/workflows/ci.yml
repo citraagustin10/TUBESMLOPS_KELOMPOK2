@@ -29,6 +29,4 @@ jobs:
         run: ruff check .
 
       - name: Run automated tests (unit, model, API)
-        env:
-          PYTHONPATH: .
-        run: python -m pytest -v
+        run: pytest -v
