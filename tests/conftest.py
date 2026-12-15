@@ -2,6 +2,10 @@ import sys
 from contextlib import suppress
 from pathlib import Path
 
+ROOT_DIR = Path(__file__).resolve().parents[1]
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+
 import mlflow
 import mlflow.sklearn
 import pytest
@@ -9,6 +13,18 @@ from mlflow.tracking import MlflowClient
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
+
+# Cegah skops/sklearn memuat DLL PyTorch lokal Windows yang tidak terpakai
+sys.modules.setdefault("torch", None)
+
+MLFLOW_DB_PATH = ROOT_DIR / "mlflow.db"
+MODEL_NAME = "imdb-sentiment"
+MODEL_ALIAS = "champion"
+import sys
+from pathlib import Path
+
+import mlflow
+import mlflow.sklearn
 
 # Cegah skops/sklearn memuat DLL PyTorch lokal Windows yang tidak terpakai
 sys.modules.setdefault("torch", None)
@@ -73,4 +89,3 @@ def ensure_champion_model():
         alias=MODEL_ALIAS,
         version=str(model_info.registered_model_version),
     )
-    
