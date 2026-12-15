@@ -1,12 +1,11 @@
 
-from pathlib import Path
 import json
+from pathlib import Path
+
 import joblib
 import mlflow
 import mlflow.sklearn
-
 from mlflow.tracking import MlflowClient
-
 
 # =====================================================
 # 1. CONFIGURATION

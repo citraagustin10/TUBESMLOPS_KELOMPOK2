@@ -14,9 +14,9 @@ from __future__ import annotations
 
 import gc
 import time
-from pathlib import Path
 
 import matplotlib
+
 matplotlib.use("Agg")
 
 import matplotlib.pyplot as plt
@@ -26,20 +26,18 @@ import numpy as np
 import optuna
 
 from src.models.train import (
-    ROOT_DIR,
     DATA_FILES,
-    REPORTS_DIR,
-    MLFLOW_DB_PATH,
     EXPERIMENT_NAME,
+    MLFLOW_DB_PATH,
     RANDOM_STATE,
-    load_dataset,
-    get_data_hash,
-    get_git_info,
+    REPORTS_DIR,
     build_model,
     calculate_metrics,
+    get_data_hash,
+    get_git_info,
+    load_dataset,
     save_confusion_matrix,
 )
-
 
 # =========================================================
 # 1. KONFIGURASI
@@ -622,7 +620,7 @@ def main():
     print(f"Best Child Run ID  : {best_run_id}")
     print(f"Best Validation F1 : {best_value:.4f}")
 
-    print(f"\nBest parameters:")
+    print("\nBest parameters:")
     print(best_params)
 
     print("\nArtifacts:")

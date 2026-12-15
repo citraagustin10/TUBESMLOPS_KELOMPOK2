@@ -1,18 +1,16 @@
 
-from pathlib import Path
 import json
+
 import joblib
 import mlflow
 import mlflow.sklearn
-
 from mlflow.tracking import MlflowClient
 
 from src.models.train import (
-    ROOT_DIR,
-    MLFLOW_DB_PATH,
     EXPERIMENT_NAME,
+    MLFLOW_DB_PATH,
+    ROOT_DIR,
 )
-
 
 # =====================================================
 # 1. CONFIGURATION
