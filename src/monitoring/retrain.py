@@ -122,7 +122,7 @@ def run_retraining(force: bool = False) -> dict | None:
         mlflow.log_param("forced", force)
         mlflow.log_metrics(metrics)
 
-        model_info = mlflow.sklearn.log_model(
+        mlflow.sklearn.log_model(
             sk_model=pipeline,
             artifact_path="model",
             registered_model_name=REGISTERED_MODEL_NAME,
@@ -140,7 +140,7 @@ def run_retraining(force: bool = False) -> dict | None:
                     print(f"   - Model versi {latest_version} dipromosikan ke alias 'champion'!")
                 else:
                     print(f"   - Model versi {latest_version} didaftarkan sebagai 'challenger'.")
-        except Exception as e:
+        except mlflow.exceptions.MlflowException as e:
             print(f"   - [Catatan] Alias MLflow dilewati: {e}")
 
     summary = {
