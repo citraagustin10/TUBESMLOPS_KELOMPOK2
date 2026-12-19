@@ -1,0 +1,22 @@
+{
+  "reference_file": "data\\processed\\cleaned_train.csv",
+  "current_file": "data\\processed\\cleaned_new_batch.csv",
+  "psi_threshold": 0.2,
+  "psi_scores": {
+    "char_length": {
+      "psi": 0.0008,
+      "status": "No significant drift"
+    },
+    "word_count": {
+      "psi": 0.0008,
+      "status": "No significant drift"
+    },
+    "avg_word_length": {
+      "psi": 0.0012,
+      "status": "No significant drift"
+    }
+  },
+  "max_psi": 0.0012,
+  "drift_detected": false,
+  "retrain_recommended": false
+}

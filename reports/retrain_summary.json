@@ -1,0 +1,13 @@
+{
+  "train_samples": 38000,
+  "test_samples": 8000,
+  "metrics": {
+    "accuracy": 0.9021,
+    "precision": 0.8955,
+    "recall": 0.9105,
+    "f1_score": 0.9029
+  },
+  "min_f1_threshold": 0.85,
+  "promoted_to_champion": true,
+  "local_model_path": "models\\retrained_model.joblib"
+}
